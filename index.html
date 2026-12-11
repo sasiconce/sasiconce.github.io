@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sasikumar Rajendran</title>
+<meta name="claude:search" content="A futuristic one-page career profile website for an IT infrastructure, cybersecurity and AI automation engineer. Visitors read his experience timeline, skills, projects and certifications and can contact him. It has a deep-space background with drifting particles, a live glowing terminal that types out IT and AI operations commands, black, electric blue and neon rose glass cards with 3D hover. Also known as a portfolio site, online CV or personal resume page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, precise, forward-looking; an engineer stepping into AI.
+   IDEA: a mission-control console in deep space: the career is a signal travelling through a neural network.
+   PICTURE: a live glowing terminal console typing real IT and AI operations commands.
+   COLOUR and TYPE: space #020204, neon cyan #3d8bff, electric purple #ff2d78, blue #1f5eff. Space Grotesk 700 + Inter.
+   LAYOUT: hero console, focus pillars, glowing timeline, skill modules, project and cert grids, contact panel. */
+:root{color-scheme:dark;--bg:#020204;--ink:#e8f0ff;--mute:#93a3bf;--cyan:#3d8bff;--purple:#ff2d78;--blue:#1f5eff;--glass:rgba(140,170,255,.055);--edge:rgba(140,180,255,.16);--edge2:rgba(61,139,255,.45)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:radial-gradient(ellipse at 15% 0%,rgba(31,94,255,.16),transparent 45%),radial-gradient(ellipse at 90% 30%,rgba(255,45,120,.13),transparent 40%),var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.06;text-wrap:balance;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.4vw,48px);margin-bottom:12px}
+.band{padding:clamp(56px,8vw,110px) max(5vw,16px);position:relative}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 36px}
+.glass{background:var(--glass);border:1px solid var(--edge);border-radius:20px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 18px 50px rgba(0,0,0,.35),inset 0 1px rgba(255,255,255,.05)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:11px 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;color:var(--ink);border:1px solid var(--edge2);background:rgba(61,139,255,.06);cursor:pointer;transition:box-shadow .25s,transform .25s,background .25s}
+.btn:hover{box-shadow:0 0 26px rgba(61,139,255,.35);transform:translateY(-2px);background:rgba(61,139,255,.12)}
+.btn.glow{border:0;color:#04101a;background:linear-gradient(110deg,var(--cyan),var(--blue) 55%,var(--purple));box-shadow:0 0 24px rgba(61,139,255,.4),0 0 60px rgba(255,45,120,.25)}
+.btn.glow:hover{box-shadow:0 0 34px rgba(61,139,255,.6),0 0 80px rgba(255,45,120,.4)}
+a:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.js .rv{opacity:0;translate:0 30px;transition:opacity .8s ease,translate .8s cubic-bezier(.2,.7,.2,1)}.js .rv.in{opacity:1;translate:0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;translate:none}}
+</style>
+</head>
+<body>
+
+<style>
+#space{position:fixed;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}
+.circuit{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.55;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cg fill='none' stroke='%2322e5ff' stroke-opacity='.09' stroke-width='1'%3E%3Cpath d='M0 40h60l20 20h60M120 0v30l20 20v70M240 150h-50l-20 20v70M30 240v-60l20-20h40M200 0v60l-20 20'/%3E%3C/g%3E%3Cg fill='%23a259ff' fill-opacity='.22'%3E%3Ccircle cx='140' cy='60' r='2.5'/%3E%3Ccircle cx='140' cy='120' r='2.5'/%3E%3Ccircle cx='90' cy='160' r='2.5'/%3E%3Ccircle cx='170' cy='170' r='2.5'/%3E%3Ccircle cx='180' cy='80' r='2.5'/%3E%3C/g%3E%3C/svg%3E");-webkit-mask-image:linear-gradient(#000,transparent 70%);mask-image:linear-gradient(#000,transparent 70%)}
+.nav{position:sticky;top:0;z-index:20;background:rgba(2,2,4,.62);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--edge)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font:700 17px "Space Grotesk",sans-serif;text-decoration:none;color:var(--ink)}
+.logo i{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-style:normal;font-size:14px;color:#04101a;background:linear-gradient(135deg,var(--cyan),var(--purple));box-shadow:0 0 18px rgba(61,139,255,.45)}
+.links{display:flex;gap:2px;flex-wrap:wrap}
+.links a{text-decoration:none;color:var(--mute);padding:8px 13px;border-radius:999px;font-weight:500;transition:color .2s,background .2s}
+.links a:hover{color:var(--cyan);background:rgba(61,139,255,.08)}
+@media(max-width:760px){.links{display:none}}
+</style>
+<canvas id="space" aria-hidden="true"></canvas>
+<div class="circuit" aria-hidden="true"></div>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#top"><i>SR</i>Sasikumar Rajendran</a>
+  <div class="links"><a href="#focus">Focus</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certs">Certifications</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(24px,4vw,64px);align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;border:1px solid var(--edge2);background:rgba(61,139,255,.06);font-size:14px;font-weight:500;color:#a9c8ff}
+.badge b{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan);animation:blink 1.8s infinite}
+@keyframes blink{50%{opacity:.25}}
+.hero h1{font-size:clamp(44px,6.6vw,80px);margin:18px 0 14px;background:linear-gradient(100deg,#f4f8ff 20%,var(--cyan) 60%,var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1s both}
+.role{font:600 clamp(17px,1.9vw,20px)/1.4 "Space Grotesk",sans-serif;margin:0 0 12px;color:#d7e6ff}
+.role span{color:var(--cyan)}
+.sub{color:var(--mute);margin:0 0 26px;max-width:52ch}
+.ctas{display:flex;gap:10px;flex-wrap:wrap}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.term{position:relative;border-radius:18px;overflow:hidden;animation:rise 1.2s .15s both;box-shadow:0 0 0 1px rgba(61,139,255,.25),0 0 50px rgba(61,139,255,.14),0 0 120px rgba(255,45,120,.14),0 30px 70px rgba(0,0,0,.5)}
+.term::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px)}
+.tbar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:rgba(10,12,22,.95);border-bottom:1px solid var(--edge)}
+.tbar i{width:12px;height:12px;border-radius:50%;background:var(--c)}
+.tbar span{flex:1;text-align:center;font:500 13px "JetBrains Mono",monospace;color:var(--mute);margin-right:44px}
+.tbody{height:clamp(320px,34vw,400px);padding:16px 18px;background:rgba(4,5,10,.92);font:13.5px/1.75 "JetBrains Mono",ui-monospace,Consolas,monospace;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.tbody div{white-space:pre-wrap;overflow-wrap:anywhere}
+.pr{color:var(--cyan)}.cmd{color:#eef4ff}.ok{color:#6fa8ff}.run{color:#ff8ab4}.dim{color:#6f7f9c}.hi{color:#ff4d8f;text-shadow:0 0 12px rgba(255,45,120,.7)}
+.caret{display:inline-block;width:8px;height:1.1em;vertical-align:-2px;background:var(--cyan);box-shadow:0 0 8px var(--cyan);animation:blink 1s steps(1) infinite}
+.tstat{display:flex;gap:6px 16px;flex-wrap:wrap;padding:9px 16px;background:rgba(10,12,22,.95);border-top:1px solid var(--edge);font:12.5px "JetBrains Mono",monospace;color:var(--mute)}
+.tstat b{color:var(--cyan);font-weight:600}
+.tnote{font-size:13px;color:var(--mute);margin:10px 2px 0;text-align:center}
+@media(max-width:520px){.tbody{font-size:12px;padding:14px 12px;height:340px}.tbar span{font-size:12px}}@keyframes float{50%{transform:translateY(-12px)}}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:clamp(36px,5vw,64px)}
+.stat{padding:18px 18px 16px;position:relative;overflow:hidden}
+.stat::after{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:linear-gradient(90deg,var(--cyan),var(--purple))}
+.stat b{display:block;font:700 clamp(28px,3.2vw,40px)/1.05 "Space Grotesk",sans-serif;color:#fff}
+.stat span{color:var(--mute);font-size:14.5px}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.term{max-width:620px;width:100%;margin:0 auto}}
+</style>
+<header class="band" id="top" style="padding-top:clamp(40px,6vw,80px)"><div class="wrap">
+  <div class="hero">
+    <div>
+      <span class="badge"><b></b>Open to IT and AI-focused roles in the UAE</span>
+      <h1>Sasikumar Rajendran</h1>
+      <p class="role">IT Infrastructure · Cybersecurity · <span>AI Agents · Automation</span></p>
+      <p class="sub">10 years running IT for 170+ pharmacy branches and 105+ retail stores in the UAE. Now building AI agents and automation for the operations I know best.</p>
+      <div class="ctas">
+        <a class="btn glow" href="#contact">Get in touch</a>
+        <a class="btn" href="https://github.com/sasiconce">GitHub</a>
+        <a class="btn" href="#contact" id="cvBtn">Request my CV</a>
+      </div>
+    </div>
+    <div>
+      <div class="term" role="img" aria-label="A glowing terminal window that types out IT and AI operations commands: checking FortiGate VPN tunnels across 170+ branches, syncing Dynamics 365 channel databases, scanning endpoints, running the Browsbot AI agent, automating new-joiner onboarding, and loading the next career step, AI Engineer.">
+        <div class="tbar"><i style="--c:#ff5f6d"></i><i style="--c:#ffc66d"></i><i style="--c:#67f5bd"></i><span>sasi@ai-ops: ~</span></div>
+        <div class="tbody" id="tbody" aria-hidden="true"></div>
+        <div class="tstat"><span><b>●</b> online</span><span>branches <b>170+</b></span><span>stores <b>105+</b></span><span>experience <b>10y</b></span><span>next <b>AI</b></span></div>
+      </div>
+      <p class="tnote">Demo console: a playful look at the work I do every day.</p>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat glass"><b>10 yrs</b><span>IT support &amp; infra</span></div>
+    <div class="stat glass"><b>170+</b><span>pharmacy branches</span></div>
+    <div class="stat glass"><b>105+</b><span>retail stores</span></div>
+    <div class="stat glass"><b>400+</b><span>Microsoft 365 users</span></div>
+    <div class="stat glass"><b>30+</b><span>live LED/AV events</span></div>
+  </div>
+</div></header>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(20px,4vw,56px);margin-bottom:clamp(40px,5vw,64px)}
+.about p{color:var(--mute);margin:0 0 14px;max-width:68ch}
+.about strong{color:var(--ink);font-weight:600}
+.langs{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.tag{font-size:13.5px;padding:5px 12px;border-radius:999px;border:1px solid var(--edge);background:rgba(140,170,255,.06);color:#c9d8f2;white-space:nowrap}
+.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.pl{padding:24px 22px;transition:border-color .3s,box-shadow .3s;transform-style:preserve-3d}
+.pl:hover{border-color:var(--edge2);box-shadow:0 0 30px rgba(61,139,255,.15),0 18px 50px rgba(0,0,0,.4)}
+.ico{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:16px;color:var(--cyan);background:linear-gradient(135deg,rgba(61,139,255,.18),rgba(255,45,120,.18));border:1px solid var(--edge2);box-shadow:0 0 18px rgba(61,139,255,.2)}
+.ico svg{width:24px;height:24px}
+.pl h3{font-size:21px;margin-bottom:8px}
+.pl p{color:var(--mute);margin:0;font-size:15.5px}
+@media(max-width:980px){.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+@media(max-width:520px){.pillars{grid-template-columns:1fr}}
+</style>
+<section class="band" id="focus"><div class="wrap">
+  <div class="about rv">
+    <h2>About me</h2>
+    <div>
+      <p>I'm an IT Infrastructure and Support Engineer with <strong>10 years of hands-on work</strong> across retail, healthcare and field services. Today I look after IT for <strong>more than 170 Pharmalink pharmacy branches</strong>, plus the corporate offices and warehouse: Microsoft Dynamics 365, POS, SQL Server, branch networks, endpoint security and the company LMS.</p>
+      <p>I've rolled out 30+ new retail stores, supported directors and senior management day to day, and contributed to ADHICS compliance and Tatmeen track-and-trace projects.</p>
+      <p>Now I'm moving into AI: I build Python and LangChain tools and study agentic AI, so I can apply AI to the real operational problems I deal with every day.</p>
+      <div class="langs"><span class="tag">Tamil</span><span class="tag">English</span><span class="tag">Hindi</span><span class="tag">Malayalam</span><span class="tag">UAE driving licence</span></div>
+    </div>
+  </div>
+  <div class="pillars" id="pillars"></div>
+</div></section>
+
+<style>
+.tl{position:relative;padding-left:64px}
+.track,.fill{position:absolute;left:22px;top:8px;width:4px;border-radius:4px}
+.track{bottom:8px;background:rgba(140,180,255,.12)}
+.fill{height:0;background:linear-gradient(var(--cyan),var(--blue),var(--purple));box-shadow:0 0 16px rgba(61,139,255,.6)}
+.job{position:relative;padding:26px 28px 22px;margin-bottom:22px}
+.node{position:absolute;left:-52px;top:28px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:3px solid var(--cyan);box-shadow:0 0 0 6px rgba(61,139,255,.1),0 0 18px rgba(61,139,255,.6)}
+.job.next .node{border-color:var(--purple);background:var(--purple);box-shadow:0 0 0 6px rgba(255,45,120,.15),0 0 24px rgba(255,45,120,.8);animation:blink 2s infinite}
+.job.next{border-color:rgba(255,45,120,.4);background:linear-gradient(135deg,rgba(255,45,120,.12),rgba(61,139,255,.04))}
+.when{font-weight:600;color:var(--cyan);font-size:14.5px}
+.job.next .when{color:#ff8ab4}
+.job h3{font-size:clamp(22px,2.6vw,28px);margin:6px 0 2px}
+.co{font-weight:500;margin:0 0 12px;color:#c9d8f2}
+.grp{font:700 15px "Space Grotesk",sans-serif;margin:16px 0 6px;color:#a9c8ff}
+.job ul{margin:0;padding-left:20px;max-width:82ch;color:var(--mute)}
+.job li{margin-bottom:5px}
+.job li::marker{color:var(--cyan)}
+details.more summary{list-style:none;cursor:pointer;font-weight:600;color:var(--cyan);min-height:44px;display:inline-flex;align-items:center;margin-top:6px}
+details.more summary::-webkit-details-marker{display:none}
+details.more .s2,details.more[open] .s1{display:none}details.more[open] .s2{display:inline}
+@media(max-width:560px){.tl{padding-left:40px}.track,.fill{left:10px}.node{left:-38px;width:18px;height:18px}.job{padding:22px 18px 18px}}
+</style>
+<section class="band" id="experience"><div class="wrap">
+  <h2 class="rv">Experience</h2>
+  <p class="lead rv">A decade-long signal path, and the next node is AI.</p>
+  <div class="tl" id="tl">
+    <div class="track"></div><div class="fill" id="fill"></div>
+    <article class="job glass rv tilt">
+      <span class="node"></span>
+      <div class="when">Jan 2024 – Present · UAE</div>
+      <h3>IT Support Engineer</h3>
+      <p class="co">Pharmalink Drug Store · 170+ branches, offices &amp; warehouse</p>
+      <div class="grp">IT operations &amp; Dynamics 365</div>
+      <ul>
+        <li>Lead first- and second-line IT operations and user support, including VIP support for directors and senior management.</li>
+        <li>Administer Dynamics 365 Finance &amp; Operations, Commerce and Retail POS; troubleshoot Scale Unit, Store Commerce, extensions and SQL Server channel databases.</li>
+        <li>Manage Active Directory accounts, groups and policies; basic SQL Server maintenance and backups.</li>
+      </ul>
+      <details class="more"><summary><span class="s1">Show more ▾</span><span class="s2">Show less ▴</span></summary>
+        <div class="grp">Infrastructure, network &amp; security</div>
+        <ul>
+          <li>Configure routers, switches, access points and FortiGate firewalls: site-to-site IPsec VPNs, policies, routes, application control.</li>
+          <li>Manage Trend Micro Vision One, SentinelOne and CrowdStrike endpoint security; maintain Wazuh and FortiGate log backups.</li>
+          <li>Support Windows, macOS, Linux, Microsoft 365/Exchange across laptops, mobiles, iPads and PDAs.</li>
+          <li>Coordinate internet, CCTV, telephony, vendors and procurement; keep asset, licence and ticket records.</li>
+        </ul>
+        <div class="grp">LMS administration</div>
+        <ul><li>Run the company LMS: users, roles, branches, groups, course assignments, learning paths, bulk imports and completion reports for HR.</li></ul>
+        <div class="grp">Onboarding &amp; offboarding</div>
+        <ul><li>SmartOffice employee numbers, fingerprint and door access, laptop prep and asset tagging, access per manager request, and full exit clearance.</li></ul>
+        <div class="grp">AV &amp; events</div>
+        <ul><li>Set up DAHUA LED walls (up to 8 × 3 m) with NovaStar controllers, ViPlex, VNNOX and Resolume Arena for 30+ live events.</li></ul>
+      </details>
+    </article>
+    <article class="job glass rv tilt">
+      <span class="node"></span>
+      <div class="when">Jul 2018 – Nov 2023 · UAE – MENA</div>
+      <h3>IT Support</h3>
+      <p class="co">Brands For Less (BFL Group) · 105+ stores</p>
+      <ul>
+        <li>Set up 30+ new retail stores on site: firewalls, switches, access points, servers, POS, Verifone terminals and PDAs.</li>
+        <li>Managed Windows Server: AD, Group Policy, DHCP, DNS, DFS, WSUS, IIS, RDS, print and file servers, plus Microsoft 365.</li>
+        <li>Managed endpoints with ManageEngine Endpoint Central; SLA-driven tickets in Freshworks and Zendesk; regular VIP support.</li>
+        <li>Supported WMS/IMS platforms and IQ Robotics pick-and-sort robots and conveyors; SQL backup and recovery with Acronis.</li>
+        <li>Fortinet, SonicWall, Sophos and EnGenius networks; Avigilon CCTV, ZKTeco access control, Barco ClickShare.</li>
+      </ul>
+    </article>
+    <article class="job glass rv tilt">
+      <span class="node"></span>
+      <div class="when">Apr 2016 – Nov 2017 · India</div>
+      <h3>IT Executive</h3>
+      <p class="co">Care IT Software Solutions (under contract to Wipro)</p>
+      <ul>
+        <li>Field service for Wipro clients in financial services, government and education under SLA, following ITIL practices.</li>
+        <li>Maintained workstations, CCTV systems, printers and scanners; logged tickets in the Oneforce portal.</li>
+      </ul>
+    </article>
+    <article class="job glass next rv tilt" style="margin-bottom:0">
+      <span class="node"></span>
+      <div class="when">Next node</div>
+      <h3>AI Engineer</h3>
+      <p class="co" style="margin:0">Bringing a decade of real IT operations to AI agents and automation.</p>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:16px}
+.mod{padding:22px;transition:border-color .3s,box-shadow .3s}
+.mod:hover,.pj:hover,.ct:hover{border-color:var(--edge2);box-shadow:0 0 30px rgba(61,139,255,.14),0 18px 50px rgba(0,0,0,.4)}
+.mh{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.mh .ico{margin:0;width:40px;height:40px;border-radius:11px}
+.mh .ico svg{width:20px;height:20px}
+.mh h3{font-size:19px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+</style>
+<section class="band" id="skills"><div class="wrap">
+  <h2 class="rv">Skill modules</h2>
+  <p class="lead rv">Ten connected systems, each one tested in live retail and healthcare environments.</p>
+  <div class="mods" id="mods"></div>
+</div></section>
+
+<style>
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.pj{padding:24px;display:flex;flex-direction:column;gap:10px;transition:border-color .3s,box-shadow .3s}
+.pj h3{font-size:22px}
+.st{align-self:flex-start;font-size:12.5px;font-weight:600;padding:4px 11px;border-radius:999px;white-space:nowrap;border:1px solid var(--edge2);color:#a9c8ff;background:rgba(61,139,255,.08)}
+.st.live{border-color:rgba(255,45,120,.6);color:#ffc2d9;background:rgba(255,45,120,.14);box-shadow:0 0 14px rgba(255,45,120,.3)}
+.pj p{margin:0;color:var(--mute)}
+.pj a{margin-top:auto;font-weight:600;text-decoration:none;color:var(--cyan);min-height:44px;display:inline-flex;align-items:center}
+.pj a:hover{text-shadow:0 0 12px var(--cyan)}
+</style>
+<section class="band" id="projects"><div class="wrap">
+  <h2 class="rv">Projects</h2>
+  <p class="lead rv">Things I build outside work, on the road to AI engineering.</p>
+  <div class="pgrid" id="pgrid"></div>
+</div></section>
+
+<style>
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px}
+.ct{padding:20px 22px;transition:border-color .3s,box-shadow .3s}
+.ct b{display:block;font:700 17px/1.3 "Space Grotesk",sans-serif;margin-bottom:4px}
+.ct span{color:var(--mute);font-size:14.5px}
+.ct.hot{border-color:rgba(255,45,120,.5)}
+</style>
+<section class="band" id="certs"><div class="wrap">
+  <h2 class="rv">Education &amp; certifications</h2>
+  <p class="lead rv">Formal training behind the hands-on work.</p>
+  <div class="cgrid" id="cgrid"></div>
+</div></section>
+
+<style>
+.cpanel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);padding:clamp(24px,4vw,48px)}
+.cinfo p{margin:0 0 10px;color:var(--mute)}
+.cinfo a{color:var(--cyan);font-weight:600}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,textarea{font:16px/1.4 Inter,sans-serif;padding:12px 14px;border:1px solid var(--edge);border-radius:12px;background:rgba(2,2,4,.6);color:var(--ink);min-height:46px;transition:border-color .2s,box-shadow .2s}
+input:focus,textarea:focus{border-color:var(--cyan);box-shadow:0 0 18px rgba(61,139,255,.2)}
+textarea{min-height:130px;resize:vertical}
+.note{font-size:14.5px;color:var(--mute);min-height:1.5em;margin:0}
+@media(max-width:760px){.cpanel{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--edge);padding:26px max(5vw,16px);color:var(--mute);font-size:14.5px;background:rgba(2,2,4,.6)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--cyan)}
+</style>
+<section class="band" id="contact"><div class="wrap">
+  <div class="cpanel glass rv">
+    <div class="cinfo">
+      <h2>Let's connect</h2>
+      <p style="margin-bottom:20px">Open to IT Support Engineer, IT Administrator and AI-focused roles in the UAE. I'm happy to share my full CV on request.</p>
+      <p>Email: <a href="mailto:sasiconce@gmail.com">sasiconce@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/sasiconce">github.com/sasiconce</a></p>
+      <p>Location: Dubai, UAE</p>
+    </div>
+    <form id="cform" novalidate>
+      <label for="cn">Your name<input id="cn" name="name" required autocomplete="name"></label>
+      <label for="ce">Your email<input id="ce" name="email" type="email" required autocomplete="email"></label>
+      <label for="cm">Message<textarea id="cm" name="message" required></textarea></label>
+      <div><button class="btn glow" type="submit">Write email</button></div>
+      <p class="note" id="cnote" aria-live="polite"></p>
+    </form>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© <span id="yr"></span> Sasikumar Rajendran</span><a href="#top">Back to top ↑</a></div></footer>
+
+<script>
+{
+const I={
+ server:'<rect x="4" y="4" width="16" height="6" rx="2"/><rect x="4" y="14" width="16" height="6" rx="2"/><path d="M8 7h.01M8 17h.01"/>',
+ shield:'<path d="M12 3 20 6v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/>',
+ bot:'<rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16h5"/>',
+ bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+ cart:'<path d="M3 4h2l2 11h11l2-8H6"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/>',
+ net:'<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5 6.5 17M12 11.5l5.5 5.5"/>',
+ win:'<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/>',
+ phone:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>',
+ users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/>',
+ screen:'<rect x="2" y="5" width="20" height="12" rx="1.5"/><path d="M7 21h10M6 9h4M6 12h7"/>',
+ headset:'<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>'
+};
+const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
+const esc=v=>String(v).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+
+const pillars=[
+ {i:'server',t:'IT Infrastructure',d:'Dynamics 365, SQL Server, Active Directory and Microsoft 365 across 170+ branches, offices and a warehouse.'},
+ {i:'shield',t:'Cybersecurity',d:'FortiGate firewalls and IPsec VPNs, SentinelOne, CrowdStrike, Trend Micro Vision One, Wazuh, and ADHICS compliance work.'},
+ {i:'bot',t:'AI Agents',d:'Python and LangChain tools like Browsbot, plus NVIDIA agentic AI training, aimed at real operations problems.'},
+ {i:'bolt',t:'Automation',d:'Onboarding and offboarding workflows, PowerShell, endpoint management at scale, and warehouse robotics support.'}
+];
+const skills=[
+ {i:'cart',t:'Dynamics 365 & retail',s:['D365 Finance & Operations','Commerce','Store Commerce / POS','Extensions','Channel database','D365 HR','SQL Server / SSMS']},
+ {i:'net',t:'Networks & security',s:['FortiGate','Cisco switches / VLANs','SonicWall','Sophos','EnGenius','IPsec VPN','WireGuard','DNS','Firewall policy','CCTV / NVR']},
+ {i:'win',t:'Systems',s:['Windows Server','Active Directory','Group Policy','Microsoft 365 / Exchange','Windows','macOS','Linux','PowerShell']},
+ {i:'shield',t:'Endpoint security & tools',s:['SentinelOne','CrowdStrike','Trend Micro Vision One','Wazuh','ManageEngine Endpoint Central','Action1','Acronis backup']},
+ {i:'bot',t:'AI & development',s:['Python','LangChain','Agentic AI','Web scraping','Automation']},
+ {i:'phone',t:'Telephony',s:['Avaya IP Office Manager','Extensions & licences','Hunt groups','Avaya J189 / J139','B199 conference phones']},
+ {i:'server',t:'Retail & warehouse IT',s:['30+ store rollouts','POS & cash drawers','Verifone & payment terminals','WMS / IMS','IQ Robotics automation','Zebra / Datamax printers']},
+ {i:'users',t:'LMS & people operations',s:['User & role management','Branches / groups','Course assignments','Bulk imports','Completion reports','Onboarding & offboarding']},
+ {i:'screen',t:'Hardware & AV',s:['DAHUA LED walls','NovaStar processors','ViPlex / VNNOX','Resolume Arena','Access control','BenQ interactive screens']},
+ {i:'headset',t:'Support & administration',s:['TeamViewer / AnyDesk','Freshworks / Zendesk','ITIL','IT asset & licence management','Vendor management','IT documentation']}
+];
+const projects=[
+ {t:'Browsbot',st:'Published on Microsoft',live:1,d:'A GenAI web scraper and Firecrawl alternative built with Python and LangChain: turns websites into clean, structured data.'},
+ {t:'Website Monitor',st:'In progress',d:'A tool that watches websites and alerts when they go down or slow down: uptime monitoring for small teams.'},
+ {t:'Internal ticket system',st:'Planned',d:'A multi-department helpdesk designed for on-prem Active Directory sign-in, built from real support workflows.'},
+ {t:'Personal WireGuard VPN',st:'Running',d:'A self-hosted WireGuard VPN on Oracle Cloud for secure, private remote access.'},
+ {t:'NDNeutral',st:'In progress',d:'A standalone antivirus desktop app for Windows, written in C#.'}
+];
+const certs=[
+ {t:'Agentic AI Explained',s:'NVIDIA · Dec 2026',hot:1},
+ {t:'Bachelor of Computer Applications (BCA)',s:'Rabindranath Tagore University, Bhopal · 2022'},
+ {t:'CompTIA A+',s:'NIIT, Chidambaram'},
+ {t:'Desktop Technician',s:'Wipro, Chennai'},
+ {t:'Advanced Networking',s:'HCL Career Development Center, Chennai'},
+ {t:'Tally.ERP 9 & business bookkeeping',s:'GENESIS House of Accounts, Chennai'}
+];
+document.getElementById('pillars').innerHTML=pillars.map(p=>`<div class="pl glass rv tilt"><div class="ico">${svg(p.i)}</div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p></div>`).join('');
+document.getElementById('mods').innerHTML=skills.map(k=>`<div class="mod glass rv tilt"><div class="mh"><div class="ico">${svg(k.i)}</div><h3>${esc(k.t)}</h3></div><div class="tags">${k.s.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></div>`).join('');
+document.getElementById('pgrid').innerHTML=projects.map(p=>`<div class="pj glass rv tilt"><h3>${esc(p.t)}</h3><span class="st${p.live?' live':''}">${esc(p.st)}</span><p>${esc(p.d)}</p><a href="https://github.com/sasiconce">View on GitHub →</a></div>`).join('');
+document.getElementById('cgrid').innerHTML=certs.map(c=>`<div class="ct glass rv${c.hot?' hot':''}"><b>${esc(c.t)}</b><span>${esc(c.s)}</span></div>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* scroll reveals */
+document.documentElement.classList.add('js');
+const rvObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rvObs.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';rvObs.observe(el)});
+
+/* timeline fill */
+const tl=document.getElementById('tl'),fill=document.getElementById('fill');let tick=false;
+const setFill=()=>{tick=false;const r=tl.getBoundingClientRect();const p=Math.min(1,Math.max(0,(innerHeight*.65-r.top)/r.height));fill.style.height=(p*(r.height-16))+'px'};
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(setFill)}},{passive:true});addEventListener('resize',setFill);setFill();
+
+/* 3D tilt */
+if(!still&&matchMedia('(hover:hover) and (pointer:fine)').matches){
+  document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.tilt');if(!c)return;const r=c.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${(-y*6).toFixed(2)}deg) rotateY(${(x*7).toFixed(2)}deg) translateZ(0)`;c.style.transition='transform .08s'});
+  document.addEventListener('pointerout',e=>{const c=e.target.closest&&e.target.closest('.tilt');if(c&&!c.contains(e.relatedTarget)){c.style.transition='transform .5s';c.style.transform=''}});
+}
+
+/* space particles */
+const sp=document.getElementById('space'),sx=sp.getContext('2d');let pts=[],SW=0,SH=0;
+const sizeSpace=()=>{const d=Math.min(devicePixelRatio||1,2);SW=innerWidth;SH=innerHeight;sp.width=SW*d;sp.height=SH*d;sx.setTransform(d,0,0,d,0,0);const n=Math.min(110,Math.round(SW*SH/13000));pts=Array.from({length:n},()=>({x:Math.random()*SW,y:Math.random()*SH,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25,r:Math.random()*1.6+.3,c:Math.random()<.7?'61,139,255':'255,45,120'}))};
+const drawSpace=()=>{sx.clearRect(0,0,SW,SH);for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0)p.x=SW;if(p.x>SW)p.x=0;if(p.y<0)p.y=SH;if(p.y>SH)p.y=0}
+  for(let i=0;i<pts.length;i++){const a=pts[i];for(let j=i+1;j<pts.length;j++){const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<120){sx.strokeStyle=`rgba(90,160,255,${(1-d/120)*.16})`;sx.lineWidth=.7;sx.beginPath();sx.moveTo(a.x,a.y);sx.lineTo(b.x,b.y);sx.stroke()}}}
+  for(const p of pts){sx.fillStyle=`rgba(${p.c},.75)`;sx.beginPath();sx.arc(p.x,p.y,p.r,0,6.283);sx.fill()}};
+sizeSpace();addEventListener('resize',sizeSpace);
+
+/* terminal console */
+const tb=document.getElementById('tbody');
+const SCRIPT=[
+ ['$','fortigate status --tunnels all'],['ok','✓ Site-to-site IPsec tunnels up'],['ok','✓ 170+ branches reachable'],
+ ['$','d365 commerce sync --channel-db'],['run','▸ Syncing Store Commerce and POS…'],['ok','✓ Channel databases healthy'],
+ ['$','endpoint scan --sentinelone --crowdstrike'],['ok','✓ No active threats · policies enforced'],
+ ['$','agent run browsbot --url docs.example.com'],['run','▸ Crawling with Python + LangChain…'],['ok','✓ Clean Markdown ready for the LLM'],
+ ['$','automate onboarding --new-joiner'],['ok','✓ AD account · M365 licence · door access'],['ok','✓ Laptop prepared and asset-tagged'],
+ ['$','career next'],['run','▸ Loading next role…'],['hi','→ AI Engineer · open to roles in the UAE'],
+ ['dim','# looping…']
+];
+const MAXL=14;
+const esc2=v=>String(v).replace(/[&<>]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[m]));
+const lineHTML=([k,txt])=>k==='$'?`<span class="pr">sasi@ai-ops:~$</span> <span class="cmd">${esc2(txt)}</span>`:`<span class="${k}">${esc2(txt)}</span>`;
+const push=html=>{const d=document.createElement('div');d.innerHTML=html;tb.appendChild(d);while(tb.children.length>MAXL)tb.firstChild.remove();return d};
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+let heroOn=true;
+const heroObs=new IntersectionObserver(es=>{heroOn=es[0].isIntersecting},{threshold:0});heroObs.observe(document.querySelector('.term'));
+const until=async()=>{while(!heroOn||document.hidden)await wait(400)};
+if(still){SCRIPT.slice(-MAXL).forEach(l=>push(lineHTML(l)))}
+else (async()=>{
+  for(;;){
+    for(const l of SCRIPT){
+      await until();
+      if(l[0]==='$'){
+        const d=push('<span class="pr">sasi@ai-ops:~$</span> <span class="cmd"></span><span class="caret"></span>');const c=d.querySelector('.cmd');
+        await wait(450);
+        for(const ch of l[1]){c.textContent+=ch;await wait(28+Math.random()*45)}
+        await wait(260);d.querySelector('.caret').remove();
+      }else{await wait(l[0]==='run'?380:520);push(lineHTML(l))}
+    }
+    await wait(1400);
+  }
+})();
+const loop=()=>{if(!document.hidden)drawSpace();requestAnimationFrame(loop)};
+if(still){drawSpace();addEventListener('resize',drawSpace)}else requestAnimationFrame(loop);
+
+/* contact */
+document.getElementById('cvBtn').addEventListener('click',()=>{const m=document.getElementById('cm');if(!m.value)m.value='Hi Sasikumar, could you please share your CV?'});
+const f=document.getElementById('cform'),note=document.getElementById('cnote');
+f.addEventListener('submit',e=>{e.preventDefault();const n=f.name.value.trim(),em=f.email.value.trim(),msg=f.message.value.trim();
+  if(!n||!em||!msg){note.textContent='Please fill in your name, email and message.';return}
+  location.href='mailto:sasiconce@gmail.com?subject='+encodeURIComponent('Website enquiry from '+n)+'&body='+encodeURIComponent(msg+'\n\n'+n+' ('+em+')');
+  note.textContent='Your email app should open with this message ready. If it doesn\'t, write to sasiconce@gmail.com.'});
+}
+</script>
+</body>
+</html>
