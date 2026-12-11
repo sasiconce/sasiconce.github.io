@@ -95,6 +95,7 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,su
       <p class="sub">10 years running IT for 170+ pharmacy branches and 105+ retail stores in the UAE. Now building AI agents and automation for the operations I know best.</p>
       <div class="ctas">
         <a class="btn glow" href="#contact">Get in touch</a>
+        <a class="btn" href="https://www.linkedin.com/in/sasikumarrajen">LinkedIn</a>
         <a class="btn" href="https://github.com/sasiconce">GitHub</a>
         <a class="btn" href="#contact" id="cvBtn">Request my CV</a>
       </div>
@@ -281,7 +282,9 @@ details.more .s2,details.more[open] .s1{display:none}details.more[open] .s2{disp
 <style>
 .cpanel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);padding:clamp(24px,4vw,48px)}
 .cinfo p{margin:0 0 10px;color:var(--mute)}
-.cinfo a{color:var(--cyan);font-weight:600}
+.cinfo a{color:var(--cyan);font-weight:600}.nw{white-space:nowrap}
+.cbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.cbtns a.btn{color:var(--ink);font-weight:600}.btn.wa{border-color:rgba(255,45,120,.55);background:rgba(255,45,120,.08)}.btn.wa:hover{box-shadow:0 0 26px rgba(255,45,120,.35)}
+.note.ok{color:#6fa8ff}.note.err{color:#ff8ab4}
 form{display:grid;gap:14px}
 label{font-weight:600;font-size:15px;display:grid;gap:6px}
 input,textarea{font:16px/1.4 Inter,sans-serif;padding:12px 14px;border:1px solid var(--edge);border-radius:12px;background:rgba(2,2,4,.6);color:var(--ink);min-height:46px;transition:border-color .2s,box-shadow .2s}
@@ -299,14 +302,18 @@ footer a{color:var(--cyan)}
       <h2>Let's connect</h2>
       <p style="margin-bottom:20px">Open to IT Support Engineer, IT Administrator and AI-focused roles in the UAE. I'm happy to share my full CV on request.</p>
       <p>Email: <a href="mailto:sasiconce@gmail.com">sasiconce@gmail.com</a></p>
+      <p>Phone: <a href="tel:+971545600545" class="nw">+971 54 560 0545</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/sasikumarrajen">linkedin.com/in/sasikumarrajen</a></p>
       <p>GitHub: <a href="https://github.com/sasiconce">github.com/sasiconce</a></p>
       <p>Location: Dubai, UAE</p>
+      <div class="cbtns"><a class="btn wa" href="https://wa.me/971545600545"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Chat on WhatsApp</a><a class="btn" href="https://www.linkedin.com/in/sasikumarrajen">LinkedIn profile</a></div>
     </div>
     <form id="cform" novalidate>
+      <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
       <label for="cn">Your name<input id="cn" name="name" required autocomplete="name"></label>
       <label for="ce">Your email<input id="ce" name="email" type="email" required autocomplete="email"></label>
       <label for="cm">Message<textarea id="cm" name="message" required></textarea></label>
-      <div><button class="btn glow" type="submit">Write email</button></div>
+      <div><button class="btn glow" type="submit" id="sendBtn">Send message</button></div>
       <p class="note" id="cnote" aria-live="polite"></p>
     </form>
   </div>
@@ -435,11 +442,22 @@ if(still){drawSpace();addEventListener('resize',drawSpace)}else requestAnimation
 
 /* contact */
 document.getElementById('cvBtn').addEventListener('click',()=>{const m=document.getElementById('cm');if(!m.value)m.value='Hi Sasikumar, could you please share your CV?'});
-const f=document.getElementById('cform'),note=document.getElementById('cnote');
-f.addEventListener('submit',e=>{e.preventDefault();const n=f.name.value.trim(),em=f.email.value.trim(),msg=f.message.value.trim();
-  if(!n||!em||!msg){note.textContent='Please fill in your name, email and message.';return}
-  location.href='mailto:sasiconce@gmail.com?subject='+encodeURIComponent('Website enquiry from '+n)+'&body='+encodeURIComponent(msg+'\n\n'+n+' ('+em+')');
-  note.textContent='Your email app should open with this message ready. If it doesn\'t, write to sasiconce@gmail.com.'});
+const f=document.getElementById('cform'),note=document.getElementById('cnote'),sendBtn=document.getElementById('sendBtn');
+const say=(t,c)=>{note.textContent=t;note.className='note'+(c?' '+c:'')};
+f.addEventListener('submit',async e=>{e.preventDefault();
+  const n=f.name.value.trim(),em=f.email.value.trim(),msg=f.message.value.trim();
+  if(!n||!em||!msg){say('Please fill in your name, email and message.','err');return}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){say('Please enter a valid email address.','err');return}
+  if(f._honey.value)return;
+  sendBtn.disabled=true;sendBtn.textContent='Sending…';say('');
+  try{
+    const r=await fetch('https://formsubmit.co/ajax/sasiconce@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:n,email:em,message:msg,_subject:'Website enquiry from '+n,_replyto:em,_template:'table',_captcha:'false'})});
+    const d=await r.json().catch(()=>({}));
+    if(r.ok&&String(d.success)==='true'){say('✓ Message sent. Thank you, I\'ll reply soon.','ok');f.reset()}
+    else throw new Error(d.message||'failed');
+  }catch(err){say('Sorry, the message could not be sent right now. Please email sasiconce@gmail.com or WhatsApp +971 54 560 0545.','err')}
+  finally{sendBtn.disabled=false;sendBtn.textContent='Send message'}
+});
 }
 </script>
 </body>
